@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+
+  <meta charset="UTF-8" />
+
+  <link rel="icon" type="image/svg+xml" href="/vite.svg" />
+
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>todolisttailwind</title>
+</head>
+
+<body class="bg-gradient-to-br from-sky-50 to-white min-h-screen flex flex-col items-center pt-12">
+    <header class="w-full max-w-6xl p-6">
+    <header class="w-full max-w-6xl p-6">
+      <div class="flex items-center justify-between gap-4">
+
+        <div>
+          <h1 class="text-2xl sm:text-3xl font-extrabold leading-tight flex items-center gap-2">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+              stroke="currentColor" class="size-6">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M11.35 3.836c-.065.21-.1.433-.1.664 0 .414.336.75.75.75h4.5a.75.75 0 0 0 .75-.75 2.25 2.25 0 0 0-.1-.664m-5.8 0A2.251 2.251 0 0 1 13.5 2.25H15c1.012 0 1.867.668 2.15 1.586m-5.8 0c-.376.023-.75.05-1.124.08C9.095 4.01 8.25 4.973 8.25 6.108V8.25m8.9-4.414c.376.023.75.05 1.124.08 1.131.094 1.976 1.057 1.976 2.192V16.5A2.25 2.25 0 0 1 18 18.75h-2.25m-7.5-10.5H4.875c-.621 0-1.125.504-1.125 1.125v11.25c0 .621.504 1.125 1.125 1.125h9.75c.621 0 1.125-.504 1.125-1.125V18.75m-7.5-10.5h6.375c.621 0 1.125.504 1.125 1.125v9.375m-8.25-3 1.5 1.5 3-3.75" />
+            </svg>
+            <span class="text-gray-800">Lista de Tarefas</span>
+          </h1>
+        </div>
+
+        <div class="flex items-center gap-3">
+
+          <div id="clockHeader"
+            class="font-mono text-lg px-3 py-2 bg-white rounded-md shadow-sm border border-gray-100">
+            13:12:30
+          </div>
+
+
+          <button id="headerNewTask"
+            class="flex items-center gap-2 px-4 py-2 bg-sky-500 hover:bg-sky-600 text-white rounded-lg shadow">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5"
+              stroke="currentColor" class="size-6">
+              <path stroke-linecap="round" stroke-linejoin="round"
+                d="M12 9v6m3-3H9m12 0a9 9 0 1 1-18 0 9 9 0 0 1 18 0Z" />
+            </svg>
+            Nova Tarefa
+          </button>
+        </div>
+      </div>
+    </header>
+
+    <div id="modal-root"></div>
+
+    <div class="w-full max-w-6xl mt-6 flex gap-3">
+      <button id="filtro-todas" class="px-4 py-2 bg-gray-200 hover:bg-gray-300 rounded">
+        Todas
+      </button>
+      <button id="filtro-pendentes" class="px-4 py-2 bg-yellow-200 hover:bg-yellow-300 rounded">
+        Pendentes
+      </button>
+      <button id="filtro-concluidas" class="px-4 py-2 bg-green-200 hover:bg-green-300 rounded">
+        Concluídas
+      </button>
+    </div>
+
+    <div class="w-full max-w-6xl mt-6 overflow-x-auto">
+      <table id="task-table" class="min-w-full border border-gray-200">
+        <thead class="bg-gray-100">
+          <tr>
+            <th class="px-4 py-2 border-b">Título</th>
+            <th class="px-4 py-2 border-b">Descrição</th>
+            <th class="px-4 py-2 border-b">Data</th>
+            <th class="px-4 py-2 border-b">Status</th>
+            <th class="px-4 py-2 border-b">Ações</th>
+          </tr>
+        </thead>
+        <tbody id="task-table-body">
+
+        </tbody>
+      </table>
+    </div>
+
+
+
+
+    <script type="module" src="/src/main.js"></script>
+</body>
+
+</html>
